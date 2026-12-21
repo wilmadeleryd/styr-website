@@ -10,7 +10,7 @@ import profilbild from '../assets/wilma-deleryd-portratt.jpg'
 // linjer, Playfair och luft – inga kort eller ikonrutor. Rosa bara i strecket
 // ovanför bokningsrubriken.
 
-const BASE = 'https://styrmedia.se'
+const BASE = 'https://www.styrmedia.se'
 const OG_IMAGE = `${BASE}/styr-og-image.jpg?v=2`
 
 const TEAL = '#004444'

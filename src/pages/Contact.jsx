@@ -26,18 +26,18 @@ export default function Contact() {
       <Helmet>
         <title>Kontakt | STYR</title>
         <meta name="description" content="Hör av er så pratar vi om vad ni behöver. Vi skräddarsyr varje projekt efter er verksamhet." />
-        <link rel="canonical" href="https://styrmedia.se/kontakt" />
+        <link rel="canonical" href="https://www.styrmedia.se/kontakt" />
         <meta property="og:type" content="website" />
         <meta property="og:title" content="Kontakt | STYR" />
         <meta property="og:description" content="Hör av er så pratar vi om vad ni behöver. Vi skräddarsyr varje projekt efter er verksamhet." />
-        <meta property="og:url" content="https://styrmedia.se/kontakt" />
-        <meta property="og:image" content="https://styrmedia.se/styr-og-image.jpg?v=2" />
+        <meta property="og:url" content="https://www.styrmedia.se/kontakt" />
+        <meta property="og:image" content="https://www.styrmedia.se/styr-og-image.jpg?v=2" />
         <meta property="og:image:width" content="1200" />
         <meta property="og:image:height" content="630" />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="Kontakt | STYR" />
         <meta name="twitter:description" content="Hör av er så pratar vi om vad ni behöver. Vi skräddarsyr varje projekt efter er verksamhet." />
-        <meta name="twitter:image" content="https://styrmedia.se/styr-og-image.jpg?v=2" />
+        <meta name="twitter:image" content="https://www.styrmedia.se/styr-og-image.jpg?v=2" />
       </Helmet>
 
       <div style={{ background: '#004444', minHeight: '100vh' }}>

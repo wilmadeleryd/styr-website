@@ -2,7 +2,7 @@
 // strukturerade datan (schema.org) i src/components/HomeStructuredData.jsx, så att
 // Google och AI-sök läser exakt samma text som besökaren.
 
-export const SITE_URL = 'https://styrmedia.se'
+export const SITE_URL = 'https://www.styrmedia.se'
 
 export const homeMeta = {
   title: 'STYR | Marknadsföring, AI-synlighet och automation i Göteborg',

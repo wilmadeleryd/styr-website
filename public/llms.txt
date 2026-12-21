@@ -6,9 +6,9 @@ STYR arbetar med små och medelstora företag, både B2B och B2C, gärna med åt
 
 ## Tjänster
 
-- [Synas](https://styrmedia.se/#tjanster): SEO, lokal synlighet och synlighet i AI-sök som ChatGPT, Perplexity och Googles AI-svar (GEO). Börjar med en analys av hur synligt företaget är i dag.
-- [Konvertera](https://styrmedia.se/hemsidor): Hemsidor, landningssidor och bokningsflöden som får besökare att boka, köpa eller höra av sig.
-- [Automatisera](https://styrmedia.se/digitala-verktyg): CRM, leadhantering, automatisk uppföljning, medlemskommunikation, integrationer, AI-agenter och månadsrapporter.
+- [Synas](https://www.styrmedia.se/#tjanster): SEO, lokal synlighet och synlighet i AI-sök som ChatGPT, Perplexity och Googles AI-svar (GEO). Börjar med en analys av hur synligt företaget är i dag.
+- [Konvertera](https://www.styrmedia.se/hemsidor): Hemsidor, landningssidor och bokningsflöden som får besökare att boka, köpa eller höra av sig.
+- [Automatisera](https://www.styrmedia.se/digitala-verktyg): CRM, leadhantering, automatisk uppföljning, medlemskommunikation, integrationer, AI-agenter och månadsrapporter.
 
 ## Så går det till
 
@@ -18,10 +18,10 @@ STYR arbetar med små och medelstora företag, både B2B och B2C, gärna med åt
 
 ## Case
 
-- [Mila Workspace](https://styrmedia.se/case/mila): community-plattform för ett coworking-space i Göteborg.
+- [Mila Workspace](https://www.styrmedia.se/case/mila): community-plattform för ett coworking-space i Göteborg.
 
 ## Kontakt
 
-- [Kontaktformulär](https://styrmedia.se/kontakt)
+- [Kontaktformulär](https://www.styrmedia.se/kontakt)
 - E-post: wilma@styrmedia.se
 - [LinkedIn](https://www.linkedin.com/company/styrmedia)

@@ -9,10 +9,10 @@ import profilbild from '../assets/wilma-deleryd-portratt.jpg'
 // Samma gröna som startsidan. Rosa (från annonserna) används bara på tre ställen:
 // andra raden i rubriken, boka-knapparna och strecket ovanför bokningsrubriken.
 
-const URL = 'https://styrmedia.se/annonsering'
+const URL = 'https://www.styrmedia.se/annonsering'
 const TITLE = 'Annonsering som blir kunder, från klick till affär | STYR'
 const DESCRIPTION = 'Fler kunder. Mindre krångel. Vi ser till att klicken från Google och Meta blir kunder. Boka ett gratis möte på 30 minuter.'
-const OG_IMAGE = 'https://styrmedia.se/styr-og-image.jpg?v=2'
+const OG_IMAGE = 'https://www.styrmedia.se/styr-og-image.jpg?v=2'
 
 const GREEN = '#004444'
 const CREAM = '#f5f0e8'
