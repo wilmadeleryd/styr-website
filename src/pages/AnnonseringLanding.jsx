@@ -3,15 +3,15 @@ import { Helmet } from 'react-helmet-async'
 import { useScrollAnimation } from '../hooks/useScrollAnimation'
 import CalBooking from '../components/CalBooking'
 import ContactForm from '../components/ContactForm'
-import profilbild from '../assets/Profilbild-Wilma-Deleryd.jpg'
+import profilbild from '../assets/wilma-deleryd-portratt.jpg'
 
 // Landningssida för Meta-annonserna ("Fler kunder. Mindre krångel.").
 // Samma gröna som startsidan. Rosa (från annonserna) används bara på tre ställen:
 // andra raden i rubriken, boka-knapparna och strecket ovanför bokningsrubriken.
 
 const URL = 'https://styrmedia.se/annonsering'
-const TITLE = 'Annonsering på Google och Meta | STYR'
-const DESCRIPTION = 'Fler kunder. Mindre krångel. Vi sköter er annonsering på Google och Meta. Boka ett gratis möte på 30 minuter.'
+const TITLE = 'Annonsering som blir kunder, från klick till affär | STYR'
+const DESCRIPTION = 'Fler kunder. Mindre krångel. Vi ser till att klicken från Google och Meta blir kunder. Boka ett gratis möte på 30 minuter.'
 const OG_IMAGE = 'https://styrmedia.se/styr-og-image.jpg?v=2'
 
 const GREEN = '#004444'
@@ -21,16 +21,16 @@ const PINK = '#fdc6be'
 
 const benefits = [
   {
-    title: 'Strategi före budget.',
-    body: 'Vi analyserar er marknad, målgrupp och konkurrenter och bygger en plan innan första annonsen går live.',
+    title: 'Rätt trafik in.',
+    body: 'Vi planerar annonseringen på Google och Meta utifrån era kunder och mål. Kampanjerna sköts tillsammans med annonspartner, och ni har en kontakt hos oss.',
   },
   {
-    title: 'Annonser som säljer.',
-    body: 'Anpassade för varje kanal och format, skapade för att stoppa scrollen och driva handling.',
+    title: 'Fler som hör av sig.',
+    body: 'Klicket landar på en sida som är byggd för att få besökaren att boka, köpa eller skicka en förfrågan.',
   },
   {
-    title: 'Resultat ni kan mäta.',
-    body: 'Full spårning från klick till förfrågan, med löpande optimering och tydlig rapportering.',
+    title: 'Inget lead tappas bort.',
+    body: 'Varje lead får svar direkt och följs upp automatiskt. Ni ser vad annonspengarna gav, från klick till kund.',
   },
 ]
 
@@ -160,7 +160,7 @@ export default function AnnonseringLanding() {
             className="font-body hero-animate hero-d1"
             style={{ fontSize: 'clamp(1.1rem, 1.5vw, 1.3rem)', lineHeight: 1.6, color: 'rgba(255,255,255,0.82)', maxWidth: '520px', margin: '0 0 44px' }}
           >
-            Vi sköter er annonsering på Google och Meta, så kan ni fokusera på verksamheten.
+            Annonser på Google och Meta ger klick. Vi ser till att klicken blir kunder, så att ni kan fokusera på verksamheten.
           </p>
           <div className="hero-animate hero-d2">
             <BookButton />
@@ -198,7 +198,7 @@ export default function AnnonseringLanding() {
           className="font-heading animate-fade"
           style={{ fontSize: 'clamp(1.2rem, 1.8vw, 1.45rem)', lineHeight: 1.5, color: GREEN, maxWidth: '760px', margin: '64px 0 0', transitionDelay: '0.3s' }}
         >
-          Vi är er partner genom hela processen, från rådgivning och strategi till färdiga kampanjer och löpande optimering.
+          En annons är bara början. Det är det som händer efter klicket som avgör om det blir en kund.
         </p>
       </section>
 
@@ -218,7 +218,7 @@ export default function AnnonseringLanding() {
 
             <div className="font-body animate-fade" style={{ display: 'flex', flexDirection: 'column', gap: '18px', maxWidth: '440px', transitionDelay: '0.15s' }}>
               <p style={{ fontSize: '18px', lineHeight: 1.7, color: '#2b3634', margin: 0 }}>
-                Ett intromöte på 30 minuter där vi lär känna ert företag och ser hur vi kan hjälpa er att få fler kunder genom digital marknadsföring.
+                Ett intromöte på 30 minuter där vi lär känna ert företag och går igenom hur ni kan få fler kunder av er annonsering.
               </p>
               <p style={{ fontSize: '16px', lineHeight: 1.7, color: '#5a6563', margin: 0 }}>
                 Ingen förberedelse krävs från er sida.

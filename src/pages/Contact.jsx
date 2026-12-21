@@ -1,7 +1,7 @@
 import { Helmet } from 'react-helmet-async'
 import { useScrollAnimation } from '../hooks/useScrollAnimation'
 import ContactForm from '../components/ContactForm'
-import profilbild from '../assets/Profilbild-Wilma-Deleryd.jpg'
+import profilbild from '../assets/wilma-deleryd-portratt.jpg'
 
 export default function Contact() {
   const leftRef = useScrollAnimation()

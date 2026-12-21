@@ -1,5 +1,5 @@
 import {
-  Layers, MousePointerClick, Package, PenTool, Search, Sparkles, Users, Workflow,
+  Inbox, MousePointerClick, PenTool, Repeat, Search, Send, Sparkles, Workflow,
 } from 'lucide-react'
 
 // Innehåll för tjänstesidorna. Varje sida renderas av src/components/ServicePage.jsx.
@@ -56,7 +56,7 @@ export const servicePages = {
     whyHeading: 'En sajt byggd för att växa med er.',
     why: [
       omWilma,
-      'Eftersom vi även arbetar med annonsering och digitala verktyg bygger vi sajter som är redo att ta emot trafik, mäta resultat och byggas vidare på.',
+      'Eftersom vi även arbetar med synlighet och automation bygger vi sajter som är redo att ta emot trafik, mäta resultat och byggas vidare på.',
     ],
     showCase: false,
     formHeading: 'Boka ett gratis intromöte.',
@@ -65,54 +65,54 @@ export const servicePages = {
 
   digitalaVerktyg: {
     path: '/digitala-verktyg',
-    tjanst: 'Digitala verktyg',
+    tjanst: 'Automation och CRM',
     meta: {
-      title: 'Digitala verktyg och plattformar | STYR',
+      title: 'Automation, CRM och leadhantering i Göteborg | STYR',
       description:
-        'Skräddarsydda plattformar, interna verktyg, kundportaler och AI-verktyg för små och medelstora företag. Snabbt och anpassat efter er verksamhet.',
+        'Samla alla förfrågningar på ett ställe och följ upp varje lead och kund automatiskt. CRM, integrationer och AI-agenter för små och medelstora företag.',
     },
-    label: 'PLATTFORMAR · VERKTYG · PRODUKTER',
-    heading: 'Digitala verktyg byggda för just er verksamhet.',
+    label: 'CRM · UPPFÖLJNING · INTEGRATIONER',
+    heading: 'Varje lead och kund följs\u00a0upp. Automatiskt.',
     intro:
-      'Vi bygger skräddarsydda plattformar, interna verktyg och digitala produkter. Det kan vara en kundportal, ett bokningssystem, ett AI-verktyg eller en produkt ni vill sälja vidare till era kunder.',
+      'Det mesta av tillväxten sitter i det som händer efter klicket. Vi samlar era förfrågningar på ett ställe, svarar direkt, följer upp tills det blir affär och ser till att kunderna kommer tillbaka.',
     cta: 'Boka ett gratis möte',
     ctaNote: 'Kostnadsfritt och utan förpliktelser.',
-    includesHeading: 'Det här hjälper vi er med.',
+    includesHeading: 'Det här tar vi hand om.',
     includes: [
       {
-        icon: Layers,
-        title: 'Interna verktyg',
-        body: 'System som ersätter manuella rutiner, kalkylark och mejltrådar, så att ert team kan lägga tiden på rätt saker.',
+        icon: Inbox,
+        title: 'CRM och leadhantering',
+        body: 'Förfrågningar från annonser, hemsida och bokning hamnar på samma ställe, så att ni ser vem som hört av sig och vad som är nästa steg.',
       },
       {
-        icon: Users,
-        title: 'Kundportaler och plattformar',
-        body: 'Inloggning, bokningar, medlemskap och community, samlat på ett ställe för era kunder eller medlemmar.',
+        icon: Send,
+        title: 'Automatisk uppföljning',
+        body: 'Den som hör av sig får svar direkt. Offerter och förfrågningar följs upp utan att någon behöver komma ihåg det.',
+      },
+      {
+        icon: Repeat,
+        title: 'Kunder som kommer tillbaka',
+        body: 'Flöden som välkomnar nya kunder och medlemmar, påminner i rätt tid och når dem som är på väg att sluta.',
       },
       {
         icon: Workflow,
-        title: 'AI-verktyg och integrationer',
-        body: 'Vi kopplar ihop era system och bygger in AI där det sparar tid, till exempel för att sammanfatta, sortera eller svara.',
-      },
-      {
-        icon: Package,
-        title: 'Digitala produkter',
-        body: 'Har ni en idé om en digital tjänst att sälja vidare? Vi hjälper er från första version till lansering.',
+        title: 'Integrationer och AI-agenter',
+        body: 'Vi kopplar ihop systemen ni redan har. När färdiga verktyg inte räcker bygger vi egna integrationer, kundportaler och interna verktyg.',
       },
     ],
-    stepsHeading: 'Så kommer vi igång.',
+    stepsHeading: 'Så jobbar vi.',
     steps: [
-      { title: 'Samtal', body: 'Vi kartlägger problemet ni vill lösa och hur ni arbetar idag.' },
-      { title: 'Förslag', body: 'Ni får ett konkret förslag på lösning, tidsplan och pris.' },
-      { title: 'Bygge och lansering', body: 'Vi bygger i korta steg så att ni kan testa tidigt, och lanserar när allt fungerar som det ska.' },
+      { title: 'Genomlysning', body: 'Vi går igenom vad som händer med en förfrågan i dag, från första kontakt till återkommande kund, och hittar var det läcker.' },
+      { title: 'Uppstart', body: 'Vi sätter upp CRM, mätning och de första automatiska flödena, kopplat till de system ni redan använder.' },
+      { title: 'Drift och tillväxt', body: 'Vi sköter det som är byggt, förbättrar flödena och bygger vidare på det som ger resultat.' },
     ],
-    whyHeading: 'Snabbt, och utan en stor byrås prislapp.',
+    whyHeading: 'Ni ser vad det ger, i\u00a0kronor.',
     why: [
+      'Varje månad får ni en rapport som visar nya kunder, behållna kunder och vad som gav dem. Då vet ni vad som är värt att göra mer av.',
       omWilma,
-      'Vi bygger med moderna verktyg som gör att en första version kan vara klar på veckor i stället för månader, så att ni snabbt kan testa och bygga vidare.',
     ],
-    showCase: true,
+    showCase: false,
     formHeading: 'Boka ett gratis intromöte.',
-    formIntro: 'Ett kostnadsfritt möte på 30 minuter där vi går igenom vad ni vill bygga och hur det kan lösas. Ingen förberedelse krävs från er sida.',
+    formIntro: 'Ett kostnadsfritt möte på 30 minuter där vi går igenom hur ni följer upp leads och kunder i dag och vad som går att automatisera först. Ingen förberedelse krävs från er sida.',
   },
 }

@@ -17,9 +17,12 @@ const buttonBase = {
 }
 
 export default function CookieBanner() {
-  const [open, setOpen] = useState(() => hasTrackers() && getConsent() === null)
+  const [open, setOpen] = useState(false)
 
   useEffect(() => {
+    // Läses först i webbläsaren så att den förrenderade HTML:en stämmer vid hydrering.
+    // eslint-disable-next-line react-hooks/set-state-in-effect
+    if (hasTrackers() && getConsent() === null) setOpen(true)
     const reopen = () => setOpen(true)
     window.addEventListener(CONSENT_EVENT, reopen)
     return () => window.removeEventListener(CONSENT_EVENT, reopen)

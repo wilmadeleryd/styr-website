@@ -1,16 +1,25 @@
 import { useEffect, useRef } from 'react'
 import { Link } from 'react-router-dom'
 import { Helmet } from 'react-helmet-async'
-import profilbild from '../assets/Profilbild-Wilma-Deleryd.jpg'
+import profilbild from '../assets/wilma-deleryd-portratt.jpg'
 import { useScrollAnimation } from '../hooks/useScrollAnimation'
 import { ServicesAccordion } from '../components/ServicesAccordion'
+import HomeStructuredData from '../components/HomeStructuredData'
+import { SITE_URL, homeMeta, heroLabel, results, steps, plans, faqs } from '../data/home'
+
+// Mila Workspace-caset ligger i utkast tills det finns fler case (se briefen). Sätt till true för att visa det igen.
+const SHOW_CASE = false
 
 export default function Home() {
   const heroRef = useRef(null)
   const omRef = useScrollAnimation()
   const servicesTitleRef = useScrollAnimation()
-  const servicesBodyRef = useScrollAnimation()
   const caseRef = useScrollAnimation()
+  const resultsRef = useScrollAnimation()
+  const stepsRef = useScrollAnimation()
+  const plansRef = useScrollAnimation()
+  const faqRef = useScrollAnimation()
+  const ctaRef = useScrollAnimation()
 
   useEffect(() => {
     const hero = heroRef.current
@@ -163,21 +172,23 @@ export default function Home() {
         }
       `}</style>
       <Helmet>
-        <title>STYR | Digitala verktyg, hemsidor och marknadsföring</title>
-        <meta name="description" content="STYR är små och medelstora företags högra hand när det kommer till digitala verktyg, hemsidor och marknadsföring. Smart, snabbt och skräddarsytt efter era behov." />
-        <link rel="canonical" href="https://styrmedia.se/" />
+        <link rel="preload" as="image" href="/hero-bg.webp" fetchPriority="high" />
+        <title>{homeMeta.title}</title>
+        <meta name="description" content={homeMeta.description} />
+        <link rel="canonical" href={`${SITE_URL}/`} />
         <meta property="og:type" content="website" />
-        <meta property="og:title" content="STYR | Digitala verktyg, hemsidor och marknadsföring" />
-        <meta property="og:description" content="STYR är små och medelstora företags högra hand när det kommer till digitala verktyg, hemsidor och marknadsföring. Smart, snabbt och skräddarsytt efter era behov." />
-        <meta property="og:url" content="https://styrmedia.se/" />
-        <meta property="og:image" content="https://styrmedia.se/styr-og-image.jpg?v=2" />
+        <meta property="og:title" content={homeMeta.title} />
+        <meta property="og:description" content={homeMeta.description} />
+        <meta property="og:url" content={`${SITE_URL}/`} />
+        <meta property="og:image" content={homeMeta.image} />
         <meta property="og:image:width" content="1200" />
         <meta property="og:image:height" content="630" />
         <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="STYR | Digitala verktyg, hemsidor och marknadsföring" />
-        <meta name="twitter:description" content="STYR är små och medelstora företags högra hand när det kommer till digitala verktyg, hemsidor och marknadsföring. Smart, snabbt och skräddarsytt efter era behov." />
-        <meta name="twitter:image" content="https://styrmedia.se/styr-og-image.jpg?v=2" />
+        <meta name="twitter:title" content={homeMeta.title} />
+        <meta name="twitter:description" content={homeMeta.description} />
+        <meta name="twitter:image" content={homeMeta.image} />
       </Helmet>
+      <HomeStructuredData />
 
       {/* Scroll driver: 200vh = 100vh hero + 100vh sticky window (80vh shrink + 20vh hold at min scale before Om enters) */}
       <div className="hero-outer" style={{ height: '200vh', position: 'relative' }}>
@@ -234,7 +245,7 @@ export default function Home() {
                 className="label mb-6 hero-animate hero-d0"
                 style={{ color: 'rgba(255,255,255,0.75)' }}
               >
-                PLATTFORMAR · HEMSIDOR · ANNONSERING
+                {heroLabel}
               </p>
               <h1
                 className="font-heading font-medium leading-tight mb-4 hero-animate hero-d1"
@@ -333,11 +344,11 @@ export default function Home() {
                 transitionDelay: '0.15s',
               }}
             >
-              <p>
-                STYR hjälper små och medelstora företag med digitala verktyg, hemsidor och annonsering.
+              <p style={{ margin: 0 }}>
+                STYR hjälper små och medelstora företag att växa med marknadsföring och automation. Vi ser till att rätt kunder hittar er, att fler av dem hör av sig, och att uppföljningen sköts automatiskt så att de stannar kvar längre.
               </p>
-              <p>
-                STYR drivs av Wilma Deleryd, med bakgrund från Handelshögskolan i Göteborg och erfarenhet av att arbeta med tillväxtbolag och entreprenörer.
+              <p style={{ margin: 0 }}>
+                Jag heter Wilma Deleryd och driver STYR i Göteborg. Jag har bakgrund från Handelshögskolan i Göteborg och erfarenhet av att arbeta med tillväxtbolag och entreprenörer.
               </p>
             </div>
             <Link
@@ -360,6 +371,7 @@ export default function Home() {
             <img
               src={profilbild}
               alt="Wilma Deleryd, grundare av STYR"
+              loading="lazy"
               style={{
                 width: '100%',
                 maxWidth: '420px',
@@ -371,6 +383,22 @@ export default function Home() {
                 borderRadius: '20px',
               }}
             />
+          </div>
+        </section>
+
+        {/* Resultat-rad */}
+        <section aria-label="Det ni får" ref={resultsRef} style={{ padding: '0 8% 96px' }}>
+          <div className="results-grid">
+            {results.map((r, i) => (
+              <div key={r.title} className="result-item animate-stagger" style={{ '--stagger-index': i }}>
+                <h3 className="font-heading" style={{ fontSize: 'clamp(1.75rem, 2.1vw, 2.25rem)', fontWeight: 600, color: '#004444', margin: '0 0 12px', lineHeight: 1.15 }}>
+                  {r.title}
+                </h3>
+                <p className="font-body" style={{ margin: 0, fontSize: '16px', lineHeight: 1.65, color: '#555555', maxWidth: '32ch' }}>
+                  {r.body}
+                </p>
+              </div>
+            ))}
           </div>
         </section>
 
@@ -392,13 +420,17 @@ export default function Home() {
           >
             Tjänster.
           </h2>
+          <p className="font-body services-intro" style={{ color: 'rgba(255,255,255,0.75)', fontSize: '18px', lineHeight: 1.7, maxWidth: '640px' }}>
+            Tre delar som hänger ihop: ni hittas, fler hör av sig, och varje lead och kund följs upp automatiskt. Vi äger flödet från klick till lojal kund och mäter hela vägen.
+          </p>
 
           {/* Accordion */}
           <ServicesAccordion />
 
         </section>
 
-        {/* Case preview */}
+        {/* Case preview (utkast, se SHOW_CASE) */}
+        {SHOW_CASE && (
         <section ref={caseRef} className="case-section" style={{ padding: '120px 8%' }}>
           <p className="label mb-10 animate">SENASTE PROJEKTET</p>
           <div className="case-grid" style={{ display: 'grid', gridTemplateColumns: '55fr 45fr', gap: '64px', alignItems: 'center' }}>
@@ -448,7 +480,88 @@ export default function Home() {
             </div>
           </div>
         </section>
+        )}
+
+        {/* Så jobbar vi */}
+        <section id="sa-jobbar-vi" ref={stepsRef} className="home-section" aria-labelledby="sa-jobbar-vi-rubrik">
+          <p className="label animate" style={{ marginBottom: '24px' }}>SÅ JOBBAR VI</p>
+          <h2 id="sa-jobbar-vi-rubrik" className="section-heading animate-heading">Från genomlysning till tillväxt.</h2>
+          <ol className="steps-grid" style={{ listStyle: 'none', padding: 0 }}>
+            {steps.map((step, i) => (
+              <li key={step.title} className="animate-stagger" style={{ '--stagger-index': i }}>
+                <span className="step-num" aria-hidden="true">{i + 1}</span>
+                <h3 className="font-heading" style={{ fontSize: '1.6rem', fontWeight: 600, color: '#111111', margin: '0 0 12px' }}>
+                  {step.title}
+                </h3>
+                <p className="font-body" style={{ margin: 0, fontSize: '17px', lineHeight: 1.7, color: '#555555' }}>
+                  {step.body}
+                </p>
+              </li>
+            ))}
+          </ol>
+        </section>
+
+        {/* Samarbetsformer */}
+        <section id="samarbete" ref={plansRef} className="home-section" style={{ background: '#f0f7f7' }} aria-labelledby="samarbete-rubrik">
+          <p className="label animate" style={{ marginBottom: '24px' }}>SAMARBETSFORMER</p>
+          <h2 id="samarbete-rubrik" className="section-heading animate-heading">Börja med grunden. Väx därifrån.</h2>
+          <p className="font-body animate-fade" style={{ fontSize: '18px', lineHeight: 1.7, color: '#555555', maxWidth: '560px', margin: 0 }}>
+            Vi börjar med en uppstart och fortsätter löpande när grunden är på plats. Upplägget anpassas efter var ni står.
+          </p>
+          <div className="plans-grid">
+            {plans.map((plan, i) => (
+              <div key={plan.title} className={`plan-card animate-stagger${i === 2 ? ' featured' : ''}`} style={{ '--stagger-index': i }}>
+                <span className="label" style={{ color: i === 2 ? 'rgba(153,210,210,0.9)' : '#006666' }}>{plan.kind}</span>
+                <h3 className="font-heading" style={{ fontSize: '2rem', fontWeight: 600, margin: 0, color: i === 2 ? '#ffffff' : '#004444' }}>
+                  {plan.title}
+                </h3>
+                <p className="font-body" style={{ margin: 0, fontSize: '16px', lineHeight: 1.65, color: i === 2 ? 'rgba(255,255,255,0.8)' : '#555555' }}>
+                  {plan.body}
+                </p>
+              </div>
+            ))}
+          </div>
+          <div className="animate-fade" style={{ marginTop: '48px' }}>
+            <Link to="/kontakt" className="cta-button dark">Be om en kostnadsfri genomlysning →</Link>
+          </div>
+        </section>
+
+        {/* FAQ */}
+        <section id="fragor" ref={faqRef} className="home-section faq-grid" aria-labelledby="fragor-rubrik">
+          <div>
+            <p className="label animate" style={{ marginBottom: '24px' }}>VANLIGA FRÅGOR</p>
+            <h2 id="fragor-rubrik" className="section-heading animate-heading">Bra att veta.</h2>
+          </div>
+          <div className="faq-list animate-fade">
+            {faqs.map(({ q, a }) => (
+              <details key={q} className="faq-item">
+                <summary><h3 style={{ margin: 0, font: 'inherit', color: 'inherit' }}>{q}</h3></summary>
+                <p className="font-body">{a}</p>
+              </details>
+            ))}
+          </div>
+        </section>
         </div>{/* end white block */}
+
+        {/* Kontakt-CTA */}
+        <section id="kontakt" ref={ctaRef} className="home-section" style={{ background: '#006666', color: '#ffffff' }} aria-labelledby="kontakt-rubrik">
+          <h2
+            id="kontakt-rubrik"
+            className="font-heading animate-heading"
+            style={{ fontSize: 'clamp(2.5rem, 5.5vw, 4.5rem)', fontWeight: 600, lineHeight: 1.05, margin: '0 0 28px', maxWidth: '16ch', color: '#ffffff' }}
+          >
+            Vill ni ha fler kunder som stannar längre?
+          </h2>
+          <p className="font-body animate-fade" style={{ fontSize: '18px', lineHeight: 1.7, color: 'rgba(255,255,255,0.85)', maxWidth: '560px', margin: '0 0 40px' }}>
+            Berätta kort var ni står i dag. Sedan ses vi i 30 minuter och går igenom vad som skulle göra störst skillnad. Det är kostnadsfritt.
+          </p>
+          <div className="animate-fade" style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: '32px' }}>
+            <Link to="/kontakt" className="cta-button">Boka genomlysning →</Link>
+            <a href="mailto:wilma@styrmedia.se" className="font-body underline-link" style={{ color: '#ffffff', fontSize: '1rem' }}>
+              eller mejla wilma@styrmedia.se
+            </a>
+          </div>
+        </section>
       </div>
     </>
   )

@@ -2,7 +2,7 @@ import { useState } from 'react'
 import { useLocation, useNavigate } from 'react-router-dom'
 import { getAttribution, markLeadPending } from '../lib/tracking'
 
-const TJANSTER = ['Annonsering', 'Hemsida', 'Digitala verktyg', 'Annat']
+const TJANSTER = ['Genomlysning', 'Synas på Google och i AI-sök', 'Hemsida', 'Automation och CRM', 'Annonsering', 'Annat']
 
 const labelBase = {
   display: 'block',

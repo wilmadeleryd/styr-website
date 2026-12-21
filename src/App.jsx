@@ -10,6 +10,7 @@ import Home from './pages/Home'
 import CaseMila from './pages/CaseMila'
 import Contact from './pages/Contact'
 import Tack from './pages/Tack'
+import NotFound from './pages/NotFound'
 import AnnonseringLanding from './pages/AnnonseringLanding'
 
 function ScrollToTop() {
@@ -53,6 +54,7 @@ export default function App() {
           {Object.values(servicePages).map(page => (
             <Route key={page.path} path={page.path} element={<ServicePage key={page.path} page={page} />} />
           ))}
+          <Route path="*" element={<NotFound />} />
         </Routes>
       </main>
       <Footer />
